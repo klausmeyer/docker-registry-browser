@@ -1,6 +1,6 @@
 class ApplicationController < ActionController::Base
-  rescue_from Faraday::ResourceNotFound, with: :not_found
   rescue_from Faraday::ClientError, with: :client_error
+  rescue_from Faraday::ResourceNotFound, with: :not_found
 
   before_action :set_current_auth
 
